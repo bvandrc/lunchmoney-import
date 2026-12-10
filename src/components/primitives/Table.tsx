@@ -10,7 +10,7 @@ import {
   useTable,
 } from '@tanstack/react-table'
 
-import { cn } from '@/utils'
+import { cn } from '@/lib/cn'
 
 const features = tableFeatures({
   rowSortingFeature,

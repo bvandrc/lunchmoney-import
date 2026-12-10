@@ -5,7 +5,8 @@ import {
   type TransactionRow,
   useTransactionRows,
 } from '@/hooks/useTransactionRows'
-import { cn, pluralize } from '@/utils'
+import { cn } from '@/lib/cn'
+import { pluralize } from '@/lib/pluralize'
 
 const AMOUNT_FORMAT = new Intl.NumberFormat('en-US', {
   style: 'currency',
