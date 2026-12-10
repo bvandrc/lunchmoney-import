@@ -43,11 +43,10 @@ public/
   sitemap.xml     Sitemap
   llms.txt        LLM-readable site summary
 src/
-  lib/            Lunch Money API client
+  lib/            Lunch Money API client and shared helpers
   components/     UI components
   hooks/          Data hooks
   styles/         Tailwind entrypoint and theme tokens
-  utils/          Shared helpers
   App.tsx         App root
   main.tsx        Entry point
 site.config.ts    Base path the site is served under
